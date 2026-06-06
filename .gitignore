@@ -1,0 +1,7 @@
+# Original Claude Design export (bulky backup, includes design chat logs)
+design_pkg/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log
